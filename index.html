@@ -1,0 +1,1244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Roberto-Website</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <style>
+    body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+}
+
+.top-bar {
+  background-color: #0d2a3e;
+  color: #fff;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 8px 90px;
+  font-size: 14px;
+}
+
+.top-bar .contact-info span {
+  margin-right: 20px;
+}
+
+.top-bar i {
+  color: #21d4b2;
+  margin-right: 6px;
+}
+
+.social-icons i {
+  margin-left: 15px;
+  color: white;
+}
+
+.social-icons :hover{
+    color: #21d4b2;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 18px 90px;
+  background: #fff;
+  box-shadow: 0 1px 2px rgba(0,0,0,0.05);
+  height: 80px;
+}
+
+.logo {
+  font-size: 28px;
+  font-weight: 600;
+  color: #333;
+}
+
+.logo .r {
+  color: #21d4b2;
+  font-weight: bold;
+  font-size: 32px;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 35px;
+  margin: 0;
+  padding: 0;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #333;
+  font-weight: 500;
+  font-size: 16px;
+}
+
+.nav-links a:hover {
+  color: #21d4b2;
+}
+
+.right-section {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+}
+
+.search-icon {
+  font-size: 18px;
+  color: #333;
+  cursor: pointer;
+}
+
+.book-btn {
+  background-color: #21d4b2;
+  border: none;
+  color: #fff;
+  font-weight: 600;
+  font-size: 16px;
+  padding: 15px 35px;
+  border-radius: 0;
+  cursor: pointer;
+  transition: 0.3s;
+  height: 80px;
+}
+
+.book-btn:hover {
+  background-color: #000000;
+}
+
+.book-btn i {
+  margin-left: 8px;
+}
+
+.hero {
+  position: relative;
+  width: 100%;
+  height: 85vh;
+  background: url('17.jpg') center/cover no-repeat;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.5);
+}
+
+.hero-content {
+  position: relative;
+  text-align: center;
+  color: #fff;
+  z-index: 2;
+}
+
+.hero-content .sub-title {
+  letter-spacing: 2px;
+  font-size: 14px;
+  margin-bottom: 10px;
+}
+
+.hero-content h1 {
+  font-size: 48px;
+  font-weight: 600;
+  margin-bottom: 20px;
+}
+
+.hero-content .btn {
+  display: inline-block;
+  border: 1px solid #fff;
+  padding: 10px 25px;
+  color: #fff;
+  text-decoration: none;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.hero-content .btn:hover {
+  background: #fff;
+  color: #000;
+}
+
+.booking-box {
+  position: absolute;
+  bottom: -60px;
+  width: 80%;
+  background: #fff;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+  border-radius: 6px;
+  z-index: 3;
+  padding: 20px 30px;
+}
+
+.booking-box form {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.input-group {
+  display: flex;
+  flex-direction: column;
+}
+
+.input-group label {
+  font-size: 14px;
+  color: #333;
+  margin-bottom: 5px;
+}
+
+.input-group input,
+.input-group select {
+  padding: 10px 15px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  font-size: 14px;
+}
+
+.check-btn {
+  background-color: #00c6b1;
+  color: #fff;
+  border: none;
+  padding: 12px 25px;
+  border-radius: 4px;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.check-btn:hover {
+  background-color: #00a896;
+}
+
+.signature {
+            font-family: 'Brush Script MT', cursive; 
+            font-size: 2.5rem;
+            color: #9ca3af; 
+            line-height: 1;
+            padding-top: 0.5rem;
+        }
+        .icon-box {
+            transition: all 0.3s ease;
+            cursor: pointer;
+            border: 1px solid #e5e7eb; 
+        }
+        .icon-box:hover {
+            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+            border-color: #10b981;
+            transform: translateY(-2px);
+        }
+        .text-accent {
+            color: #10b981;
+        }
+
+         .details-bg {
+            background-color: #052b36;
+        }
+
+        .detail-item {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+            color: #ffffff;
+            font-size: 1.125rem; 
+        }
+
+        .btn-accent {
+            background-color: #38bdf8; 
+            color: #052b36;
+            transition: background-color 0.3s ease, transform 0.2s;
+        }
+
+        .btn-accent:hover {
+            background-color: #60e4ff;
+            transform: translateY(-1px);
+        }
+
+        .btn-secondary {
+            background-color: rgba(255, 255, 255, 0.1);
+            color: white;
+            transition: background-color 0.3s ease, transform 0.2s;
+        }
+
+        .btn-secondary:hover {
+            background-color: rgba(255, 255, 255, 0.2);
+            transform: translateY(-1px);
+        }
+
+        .checkmark-icon {
+            width: 1.25rem;
+            height: 1.25rem;
+            color: #38bdf8;
+            stroke-width: 3;
+        }
+
+        .testimonial-container {
+            display: flex;
+            background: white;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+            border-radius: 8px;
+            max-width: 900px; 
+            overflow: hidden;
+            flex-wrap: wrap; 
+            margin-left: 200px;
+        }
+
+        .testimonial-image-wrapper {
+            flex: 1;
+            min-width: 300px;
+            max-height: 400px;
+        }
+
+        .testimonial-image {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+        }
+
+        .testimonial-content {
+            flex: 2;
+            padding: 40px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            min-width: 350px;
+        }
+
+        .testimonial-content .subtitle {
+            text-transform: uppercase;
+            font-size: 0.8rem;
+            font-weight: 600;
+            color: #00c6b1;
+            letter-spacing: 1px;
+            margin-bottom: 5px;
+        }
+
+        .testimonial-content .title {
+            font-size: 2rem;
+            font-weight: 700;
+            color: var(--text-dark);
+            margin: 0 0 20px 0;
+        }
+
+        .testimonial-content .quote {
+            font-size: 1.1rem;
+            line-height: 1.6;
+            color: var(--text-dark);
+            font-style: italic;
+            margin-bottom: 20px;
+        }
+
+        .testimonial-content .rating {
+            color: rgb(250, 236, 48);
+            margin-bottom: 20px;
+        }
+
+        .testimonial-content .rating span {
+            font-size: 1.2rem;
+        }
+
+        .testimonial-content .author {
+            font-size: 0.95rem;
+            font-weight: 600;
+            color: var(--text-dark);
+        }
+
+        .testimonial-content .author-role {
+            font-weight: 400;
+            color: #00c6b1;
+            margin-left: 5px;
+        }
+
+        .testimonial-dots {
+            margin-top: 30px;
+            display: flex;
+        }
+
+        .testimonial-dots .dot {
+            width: 10px;
+            height: 10px;
+            background-color: rgb(46, 44, 44);
+            border-radius: 50%;
+            margin-right: 8px;
+        }
+
+        .testimonial-dots .dot.active {
+            background-color: #21d4b2;
+        }
+
+        .card-section {
+    display: flex;
+    flex-wrap: wrap; 
+    width: 100%;
+    max-width: 1600px;
+    margin: 0 auto;
+}
+
+.card {
+    flex: 1 1 25%; 
+    min-width: 250px; 
+    height: 600px;
+    position: relative;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    overflow: hidden; 
+}
+
+.card-1 {
+    background-image: url("2.jpg");
+}
+.card-2 {
+    background-image: url("3.jpg");
+}
+.card-3 {
+    background-image: url("4.jpg");
+}
+.card-4 {
+    background-image: url("5.jpg");
+}
+
+.overlay {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    box-sizing: border-box;
+    padding: 20px;
+    color: rgb(255, 255, 255);
+}
+
+.green-overlay {
+    min-height: 200px;
+    padding-bottom: 50px; 
+}
+
+.dark-overlay {
+    background-color: black;
+    padding: 30px 20px;
+}
+
+.category {
+    font-size: 0.8em;
+    font-weight: 400;
+    text-transform: uppercase;
+    margin: 0 0 5px 0;
+    opacity: 0.9;
+}
+
+.title {
+    font-size: 1.5em;
+    font-weight: 700;
+    margin: 0 0 10px 0;
+    line-height: 1;
+}
+
+.description {
+    font-size: 0.9em;
+    font-weight: 300;
+    line-height: 1.4;
+    margin: 0;
+}
+
+.discover-link {
+    display: block;
+    color: white;
+    text-decoration: none;
+    font-weight: 700;
+    font-size: 1em;
+    position: absolute;
+    bottom: 20px;
+    left: 20px;
+    width: calc(100% - 40px);
+    border: 1px solid white;
+    border-radius: 3px;
+    width: 150px;
+    height: 45px;
+    margin-left: 60px;
+    padding: 10px;
+}
+
+.discover-link:hover{
+    background-color: #21d4b2;
+}
+
+.header-section {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+
+        .category-label {
+            color: var(--primary-color);
+            font-size: 0.85em;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin: 0 0 10px 0;
+        }
+
+        .main-title {
+            font-size: 2.5em;
+            font-weight: 700;
+            margin: 0;
+            line-height: 1.1;
+        }
+
+        .post-grid {
+            display: flex;
+            justify-content: space-between;
+            gap: 30px; 
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .post-card {
+            flex: 1; 
+            min-width: 300px; 
+            text-decoration: none;
+            color: inherit;
+            display: flex; 
+            flex-direction: column;
+            transition: transform 0.3s ease;
+        }
+
+        .post-card:hover {
+            transform: translateY(-3px);
+        }
+        
+        .post-image-container {
+            width: 100%;
+            height: 250px; 
+            overflow: hidden;
+            border-radius: 4px;
+            margin-bottom: 20px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+        }
+
+        .post-image {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.4s ease;
+        }
+
+        .post-card:hover .post-image {
+            transform: scale(1.05);
+        }
+
+        .post-meta {
+            display: flex;
+            align-items: center;
+            margin-bottom: 10px;
+            font-size: 0.9em;
+        }
+
+        .post-date {
+            color: rgb(182, 178, 178);
+            text-transform: uppercase;
+            margin-right: 15px;
+        }
+
+        .post-tag {
+            color: #00c6b1;
+            font-weight: 600;
+            text-transform: uppercase;
+            border: 1px solid #00c6b1;
+            padding: 2px 8px;
+            border-radius: 3px;
+        }
+
+        .post-title {
+            font-size: 1.4em;
+            font-weight: 700;
+            margin: 0 0 10px 0;
+            line-height: 1.3;
+        }
+
+        .post-description {
+            color: rgb(182, 178, 178);
+            font-size: 1em;
+            line-height: 1.5;
+            margin-bottom: 15px;
+            flex-grow: 1;
+        }
+
+        .read-more {
+            display: inline-block;
+            font-size: 1.5em; 
+            color: rgb(182, 178, 178);
+            transition: color 0.3s ease;
+        }
+
+        .post-card:hover .read-more {
+            color: #00c6b1;
+        }
+
+        .cta-section {
+            background-image: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url('1.jpg');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            padding: 60px 20px;
+            color: white;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin-bottom: 50px;
+        }
+
+        .cta-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            max-width: 1200px;
+            width: 100%;
+        }
+
+        .cta-text h2 {
+            font-size: 2.5em;
+            font-weight: 700;
+            margin: 0 0 10px 0;
+        }
+
+        .cta-text p {
+            font-size: 1.2em;
+            font-weight: 400;
+            opacity: 0.9;
+            margin: 0;
+        }
+
+        .cta-button {
+            background-color: var(--cta-button-color);
+            color: white;
+            text-decoration: none;
+            padding: 15px 30px;
+            font-size: 1.1em;
+            font-weight: 600;
+            border-radius: 4px;
+            transition: background-color 0.3s ease;
+            white-space: nowrap;
+        }
+
+        .cta-button:hover {
+            background-color: #179383;
+        }
+        
+        .logo-section {
+            max-width: 1200px;
+            margin: 0 auto 40px auto;
+            padding: 20px 0;
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+
+        .logo-item {
+            min-width: 120px;
+            text-align: center;
+            opacity: 0.6;
+            transition: opacity 0.3s ease;
+            cursor: pointer;
+            margin-left: 40px;
+        }
+
+        .logo-item:hover {
+            opacity: 1;
+        }
+
+        .logo-icon {
+            width: 60px;
+            height: 60px;
+            margin: 0 auto 8px auto;
+            display: block;
+        }
+
+        .logo-text {
+            font-size: 0.8em;
+            font-weight: 600;
+            color: rgb(182, 178, 178);
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+.roberto-footer {
+  background-color: #000;
+  color: #fff;
+  padding: 4rem 1.5rem 2rem;
+  font-family: "Poppins", sans-serif;
+}
+
+.footer-content {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 2.5rem;
+  max-width: 1280px;
+  margin: 0 auto;
+  padding-bottom: 3rem;
+}
+
+.footer-col h2 {
+  font-size: 1.875rem;
+  font-weight: 700;
+  margin-bottom: 1rem;
+  color: #14b8a6;
+}
+
+.footer-col h3 {
+  font-size: 1.25rem;
+  font-weight: 600;
+  margin-bottom: 1rem;
+  color: #fff;
+}
+
+.footer-col p {
+  font-size: 0.9rem;
+  color: #9ca3af;
+  line-height: 1.6;
+  margin-bottom: 0.5rem;
+}
+
+.address {
+  margin-top: 0.75rem;
+}
+
+.blog-links a {
+  display: block;
+  color: #fff;
+  text-decoration: none;
+  font-weight: 600;
+  margin-top: 0.75rem;
+  transition: color 0.3s;
+}
+
+.blog-links a:hover {
+  color: #14b8a6;
+}
+
+.blog-links .date {
+  color: #9ca3af;
+  font-size: 0.8rem;
+  margin-top: 0.25rem;
+}
+
+.navigation-links ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.navigation-links li {
+  margin-bottom: 0.5rem;
+}
+
+.navigation-links a {
+  color: #9ca3af;
+  text-decoration: none;
+  font-size: 0.9rem;
+  transition: color 0.3s;
+  position: relative;
+}
+
+.navigation-links a::before {
+  content: "›";
+  color: #14b8a6;
+  font-weight: bold;
+  margin-right: 8px;
+}
+
+.navigation-links a:hover {
+  color: #14b8a6;
+}
+
+.newsletter p {
+  color: #9ca3af;
+  font-size: 0.875rem;
+  margin-bottom: 1rem;
+}
+
+.newsletter form {
+  display: flex;
+  align-items: center;
+  position: relative;
+  max-width: 300px;
+}
+
+.newsletter input[type="email"] {
+  flex: 1;
+  padding: 0.75rem 1rem;
+  border: none;
+  border-radius: 0.5rem 0 0 0.5rem;
+  font-size: 0.9rem;
+  outline: none;
+  background-color: #f9fafb;
+  color: #000;
+}
+
+.newsletter button {
+  background-color: #14b8a6;
+  border: none;
+  color: #fff;
+  padding: 0.75rem 1rem;
+  border-radius: 0 0.5rem 0.5rem 0;
+  cursor: pointer;
+  transition: background-color 0.3s;
+  font-weight: 600;
+}
+
+.newsletter button:hover {
+  background-color: #0d9488;
+}
+
+.footer-bottom {
+  border-top: 1px solid #1f2937;
+  padding-top: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  text-align: center;
+  font-size: 0.875rem;
+  color: #9ca3af;
+}
+
+.footer-bottom p {
+  margin: 0;
+}
+
+.footer-bottom i.fa-heart {
+  color: #ef4444;
+  margin: 0 4px;
+}
+
+.social-links {
+  display: flex;
+  gap: 1rem;
+}
+
+.social-links a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 2rem;
+  height: 2rem;
+  border-radius: 50%;
+  background-color: transparent;
+  color: #9ca3af;
+  text-decoration: none;
+  transition: all 0.3s;
+  border: 1px solid #1f2937;
+}
+
+.social-links a:hover {
+  background-color: #14b8a6;
+  color: #fff;
+  border-color: #14b8a6;
+}
+
+  </style>
+</head>
+<body>
+
+  <div class="top-bar">
+    <div class="contact-info">
+      <span><i class="fa-solid fa-phone"></i> (123) 456-789-1230</span>
+      <span><i class="fa-solid fa-envelope"></i> info.colorlib@gmail.com</span>
+    </div>
+    <div class="social-icons">
+      <i class="fa-brands fa-facebook-f"></i>
+      <i class="fa-brands fa-twitter"></i>
+      <i class="fa-brands fa-dribbble"></i>
+      <i class="fa-brands fa-instagram"></i>
+    </div>
+  </div>
+  <nav class="navbar">
+    <div class="logo">
+      <img src="logo.png" alt="logo">
+    </div>
+
+    <ul class="nav-links">
+      <li><a href="#">Home</a></li>
+      <li><a href="#">Rooms</a></li>
+      <li><a href="#">About Us</a></li>
+      <li><a href="#">Pages <i class="fa-solid fa-angle-down"></i></a></li>
+      <li><a href="#">News</a></li>
+      <li><a href="#">Contact</a></li>
+    </ul>
+
+    <div class="right-section">
+      <i class="fa-solid fa-magnifying-glass search-icon"></i>
+      <button class="book-btn">Book Now <i class="fa-solid fa-arrow-right"></i></button>
+    </div>
+  </nav>
+
+   <section class="hero">
+    <div class="overlay"></div>
+    <div class="hero-content">
+      <p class="sub-title">HOTEL & RESORT</p>
+      <h1>Welcome To Roberto</h1>
+      <a href="#" class="btn">Discover Now</a>
+    </div>
+
+    <div class="booking-box">
+      <form>
+        <div class="input-group">
+          <label>Check In</label>
+          <input type="date" required>
+        </div>
+        <div class="input-group">
+          <label>Check Out</label>
+          <input type="date" required>
+        </div>
+        <div class="input-group">
+          <label>Room</label>
+          <select>
+            <option>01</option>
+            <option>02</option>
+            <option>03</option>
+          </select>
+        </div>
+        <div class="input-group">
+          <label>Adult</label>
+          <select>
+            <option>01</option>
+            <option>02</option>
+            <option>03</option>
+          </select>
+        </div>
+        <div class="input-group">
+          <label>Children</label>
+          <select>
+            <option>01</option>
+            <option>02</option>
+            <option>03</option>
+          </select>
+        </div>
+        <button type="submit" class="check-btn">Check Availability</button>
+      </form>
+    </div>
+  </section>
+  <br><br><br><br>
+  <div class="max-w-7xl mx-auto bg-white p-6 md:p-10 lg:p-16 rounded-xl shadow-2xl">
+        <div class="flex flex-col lg:flex-row gap-12 lg:gap-20">
+            <div class="lg:w-1/2">
+                <p class="text-sm font-semibold uppercase text-accent tracking-widest mb-2">About Us</p>
+                <h1 class="text-4xl md:text-5xl font-extrabold text-gray-800 leading-tight mb-6">
+                    Welcome To <br> Roberto Hotel Luxury
+                </h1>
+
+                <p class="text-lg text-gray-600 mb-8">
+                    With over 340 hotels worldwide, NH Hotel Group offers a wide variety of hotels catering for a perfect stay no matter where your destination.
+                </p>
+
+                <div class="mb-10 pt-4">
+                    <p class="text-gray-700 font-medium text-lg">Manager: Michen Taylor</p>
+                    <p class="signature">Michen</p>
+                </div>
+            </div>
+            <div class="lg:w-1/2 flex gap-4 md:gap-6">
+                <div class="w-1/2 flex flex-col gap-4 md:gap-6">
+                    <img src="13.jpg"
+                        alt="View of a white terrace overlooking the sea, possibly Santorini."
+                        class="w-full h-auto object-cover rounded-xl shadow-md transition-transform duration-300 hover:scale-[1.02] aspect-square">
+                    <img src="14.jpg"
+                        alt="Man relaxing in an infinity pool overlooking the ocean."
+                        class="w-full h-auto object-cover rounded-xl shadow-md transition-transform duration-300 hover:scale-[1.02] aspect-[4/3]">
+                </div>
+                <div class="w-1/2 pt-10 md:pt-16">
+                    <img src="15.jpg"
+                        alt="Two people relaxing on paddleboards in clear blue water."
+                        class="w-full h-auto object-cover rounded-xl shadow-xl transition-transform duration-300 hover:scale-[1.02] aspect-[3/4]">
+                </div>
+
+            </div>
+        </div>
+        <div class="mt-16 mb-8 border-t border-gray-100"></div>
+        <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-5 gap-4 md:gap-6 lg:gap-8 justify-center">
+            <div class="icon-box p-6 flex flex-col items-center text-center rounded-xl bg-white shadow-sm">
+                <img src="icon-1.png" alt="icons">
+                <p class="font-semibold text-gray-700">Transportion</p>
+            </div>
+            <div class="icon-box p-6 flex flex-col items-center text-center rounded-xl bg-white shadow-sm">
+                <img src="icon-2.png" alt="icons">
+                <p class="font-semibold text-gray-700">Reiseservice</p>
+            </div>
+            <div class="icon-box p-6 flex flex-col items-center text-center rounded-xl bg-white shadow-sm">
+                <img src="icon-3.png" alt="icons">
+                <p class="font-semibold text-gray-700">Spa Relaxation</p>
+            </div>
+            <div class="icon-box p-6 flex flex-col items-center text-center rounded-xl bg-white shadow-sm">
+                <img src="icon-4.png" alt="icons">
+                <p class="font-semibold text-gray-700">Restaurant</p>
+            </div>
+            <div class="icon-box p-6 flex flex-col items-center text-center rounded-xl bg-white shadow-sm">
+                <img src="icon-1.png" alt="icons">
+                <p class="font-semibold text-gray-700">Bar & Drink</p>
+            </div>
+        </div>
+    </div>
+<br><br>
+    <div class="max-w-6xl w-full mx-auto flex flex-col lg:flex-row shadow-2xl rounded-xl overflow-hidden">
+        <div class="lg:w-1/2 image-section">
+            <img
+                src="16.jpg"
+                alt="A beautifully styled Premium King Room with a modern bedside lamp."
+                class="w-full h-full object-cover">
+        </div>
+        <div class="lg:w-1/2 details-bg p-8 md:p-12 flex flex-col justify-between">
+            <div>
+                <h2 class="text-4xl md:text-5xl font-extrabold text-white mb-6">
+                    Premium King Room
+                </h2>
+                <div class="flex items-baseline mb-10">
+                    <span class="text-4xl font-bold text-sky-400">400$</span>
+                    <span class="text-xl text-gray-300 ml-2">/ Day</span>
+                </div>
+                <div class="space-y-4">
+                    <div class="detail-item">
+                        <svg class="checkmark-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path><path d="M22 4L12 14.01l-3-3"></path></svg>
+                        <p>Size <span class="text-gray-400 font-light ml-4">: 30 ft</span></p>
+                    </div>
+                    <div class="detail-item">
+                        <svg class="checkmark-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path><path d="M22 4L12 14.01l-3-3"></path></svg>
+                        <p>Capacity <span class="text-gray-400 font-light ml-4">: Max person 5</span></p>
+                    </div>
+                    <div class="detail-item">
+                        <svg class="checkmark-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path><path d="M22 4L12 14.01l-3-3"></path></svg>
+                        <p>Bed <span class="text-gray-400 font-light ml-4">: King Beds</span></p>
+                    </div>
+                    <div class="detail-item">
+                        <svg class="checkmark-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path><path d="M22 4L12 14.01l-3-3"></path></svg>
+                        <p>Services <span class="text-gray-400 font-light ml-4">: WiFi, Television, Bathroom</span></p>
+                    </div>
+                </div>
+            </div>
+            <div class="mt-12 flex flex-col md:flex-row justify-end gap-3">
+                <button class="btn-secondary px-8 py-3 rounded-md font-semibold text-lg shadow-lg order-2 md:order-1">
+                    Previous
+                </button>
+                <button class="btn-accent px-8 py-3 rounded-md font-semibold text-lg shadow-lg order-1 md:order-2">
+                    Next &rarr;
+                </button>
+            </div>
+        </div>
+    </div>
+    <br><br>
+    <div class="testimonial-container">
+        <div class="testimonial-image-wrapper">
+            <img src="11.jpg.webp" alt="Smiling young man" class="testimonial-image">
+        </div>
+
+        <div class="testimonial-content">
+            <p class="subtitle">Testimonials</p>
+            <h2 class="title">Our Guests Love Us</h2>
+            <p class="quote">"Lorem ipsum dolor sit amet, consectetur adipisicing elit. Dolor, ex quos. Alias a rem maiores, possimus dicta sit distinctio quia iusto!"</p>
+
+            <div class="rating">
+                <span class="star">★</span>
+                <span class="star">★</span>
+                <span class="star">★</span>
+                <span class="star">★</span>
+                <span class="star">★</span>
+            </div>
+
+            <p class="author">
+                Downey Sarah - 
+                <span class="author-role">CEO Deercreative</span>
+            </p>
+
+            <div class="testimonial-dots">
+                <div class="dot active"></div>
+                <div class="dot"></div>
+                <div class="dot"></div>
+                <div class="dot"></div>
+            </div>
+        </div>
+    </div>
+    <br><br>
+    <div class="card-section">
+
+        <div class="card card-1">
+            <div class="overlay green-overlay">
+                <p class="category">Entertainment</p>
+                <h3 class="title">Racing Bike</h3>
+                <p class="description">I focus a lot on helping the first time or inexperienced traveller head out prepared and confident...</p>
+                <a href="#" class="discover-link">Discover Now &rarr;</a>
+            </div>
+        </div>
+
+        <div class="card card-2">
+            <div class="overlay green-overlay">
+                <p class="category">Entertainment</p>
+                <h3 class="title">Racing Bike</h3>
+                <p class="description">I focus a lot on helping the first time or inexperienced traveller head out prepared and confident...</p>
+                <a href="#" class="discover-link">Discover Now &rarr;</a>
+            </div>
+        </div>
+
+        <div class="card card-3">
+            <div class="overlay green-overlay">
+                <p class="category">Entertainment</p>
+                <h3 class="title">Racing Bike</h3>
+                <p class="description">I focus a lot on helping the first time or inexperienced traveller head out prepared and confident...</p>
+                <a href="#" class="discover-link">Discover Now &rarr;</a>
+            </div>
+        </div>
+
+        <div class="card card-4">
+            <div class="overlay green-overlay">
+                <p class="category">Entertainment</p>
+                <h3 class="title">Racing Bike</h3>
+                <p class="description">I focus a lot on helping the first time or inexperienced traveller head out prepared and confident...</p>
+                <a href="#" class="discover-link">Discover Now &rarr;</a>
+            </div>
+        </div>
+
+    </div>
+    <br><br>
+    <div class="header-section">
+        <p class="category-label">OUR BLOG</p>
+        <h1 class="main-title">Latest News & Event</h1>
+    </div>
+
+    <div class="post-grid">
+        <a href="#" class="post-card">
+            <div class="post-image-container">
+                <img src="2.jpg" alt="Modern room interior with bed and desk" class="post-image">
+            </div>
+            <div class="post-meta">
+                <span class="post-date">JAN 02, 2019</span>
+                <span class="post-tag">EVENT</span>
+            </div>
+            <h2 class="post-title">Learn How To Motivate Yourself</h2>
+            <p class="post-description">
+                How many free autoresponders have you tried? And how many emails did you get through using them?
+            </p>
+            <span class="read-more">&rarr;</span>
+        </a>
+        <a href="#" class="post-card">
+            <div class="post-image-container">
+                <img src="3.jpg" alt="Large, weathered HOTEL sign letters" class="post-image" >
+            </div>
+            <div class="post-meta">
+                <span class="post-date">JAN 02, 2019</span>
+                <span class="post-tag">EVENT</span>
+            </div>
+            <h2 class="post-title">What If Let You Run The Hubble</h2>
+            <p class="post-description">
+                My point here is that if you have no clue for the answers above you probably are not operating a followup.
+            </p>
+            <span class="read-more">&rarr;</span>
+        </a>
+
+        <a href="#" class="post-card">
+            <div class="post-image-container">
+                <img src="4.jpg" alt="Person eating breakfast in bed" class="post-image">
+            </div>
+            <div class="post-meta">
+                <span class="post-date">JAN 02, 2019</span>
+                <span class="post-tag">EVENT</span>
+            </div>
+            <h2 class="post-title">Six Pack Abs The Big Picture</h2>
+            <p class="post-description">
+                Some good steps to take to ensure you are getting what you need out of a autoresponder include...
+            </p>
+            <span class="read-more">&rarr;</span>
+        </a>
+
+    </div>
+
+    <div class="cta-section">
+        <div class="cta-content">
+            <div class="cta-text">
+                <h2>Contact us now!</h2>
+                <p>Contact (+12) 345-678-9999 to book directly or for advice</p>
+            </div>
+            <a href="#" class="cta-button">Contact Now</a>
+        </div>
+    </div>
+    <div class="logo-section">
+        <div class="logo-item">
+            <img src="p1.png" alt="p1">
+        </div>
+        <div class="logo-item">
+             <img src="p2.png" alt="p2">
+        </div>
+        <div class="logo-item">
+            <img src="p3.png" alt="p3">
+        </div>
+        <div class="logo-item">
+            <img src="p4.png" alt="p4">
+        </div>
+
+        <div class="logo-item">
+            <img src="p5.png" alt="p5">
+        </div>
+        
+    </div>
+
+    <footer class="roberto-footer">
+    <div class="footer-content">
+      <div class="footer-col contact-info">
+        <img src="logo2.png" alt="logo2">
+        <br>
+        <p>+12 345-678-9999</p>
+        <p>info.colorlib@gmail.com</p>
+        <p class="address">856 Cardia Extension Apt. 356, Lake Deangeloburgh, South Africa</p>
+      </div>
+
+      <div class="footer-col blog-links">
+        <h3>Our Blog</h3>
+        <a href="#">Freelance Design Tricks How</a>
+        <p class="date">Jan 02, 2019</p>
+        <a href="#">Free Advertising For Your Online</a>
+        <p class="date">Jan 02, 2019</p>
+      </div>
+
+      <div class="footer-col navigation-links">
+        <h3>Links</h3>
+        <ul>
+          <li><a href="#">About Us</a></li>
+          <li><a href="#">Our Room</a></li>
+          <li><a href="#">Career</a></li>
+          <li><a href="#">FAQs</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col newsletter">
+        <h3>Subscribe Newsletter</h3>
+        <p>Subscribe our newsletter ger got notification about new updates.</p>
+        <form action="#">
+          <input type="email" placeholder="Enter your email..">
+          <button type="submit">GO</button>
+        </form>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>Copyright ©2025 All rights reserved | This template is made with <i class="fa-solid fa-heart"></i> by Colorlib
+      </p>
+      <div class="social-links">
+        <a href="#"><i class="fab fa-facebook-f"></i></a>
+        <a href="#"><i class="fab fa-twitter"></i></a>
+        <a href="#"><i class="fab fa-instagram"></i></a>
+        <a href="#"><i class="fab fa-youtube"></i></a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
